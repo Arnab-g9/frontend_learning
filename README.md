@@ -1,7 +1,7 @@
-# Redux Saga Learning
+# frontend_learning
 
-A small React and Redux Toolkit app for learning Redux Saga. Posts are fetched
-from JSONPlaceholder by a Saga worker.
+A React and Redux Toolkit app for learning Redux Saga. Posts are fetched from
+JSONPlaceholder by a Saga worker.
 
 ## Run locally
 
