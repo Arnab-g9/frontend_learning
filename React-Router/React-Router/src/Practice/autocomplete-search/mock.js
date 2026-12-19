@@ -1,0 +1,22 @@
+export const searchList = [
+    { "id": 1, "name": "React" },
+    { "id": 2, "name": "React Native" },
+    { "id": 3, "name": "React Router" },
+    { "id": 4, "name": "React Redux" },
+    { "id": 5, "name": "React Query" },
+    { "id": 6, "name": "JavaScript" },
+    { "id": 7, "name": "TypeScript" },
+    { "id": 8, "name": "Next.js" },
+    { "id": 9, "name": "Node.js" },
+    { "id": 10, "name": "Express.js" },
+    { "id": 11, "name": "Angular" },
+    { "id": 12, "name": "Vue.js" },
+    { "id": 13, "name": "Redux Toolkit" },
+    { "id": 14, "name": "HTML" },
+    { "id": 15, "name": "CSS" },
+    { "id": 16, "name": "Tailwind CSS" },
+    { "id": 17, "name": "MongoDB" },
+    { "id": 18, "name": "PostgreSQL" },
+    { "id": 19, "name": "Python" },
+    { "id": 20, "name": "Java" }
+]
