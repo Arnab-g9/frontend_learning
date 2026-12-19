@@ -1,42 +1,45 @@
-import { useEffect } from "react";
-import { useDispatch, useSelector } from "react-redux"
-import { fetchPosts } from "../features/posts/postsSlice";
-import { fetchPostsRequest } from "../features/posts/postsSagaSlice";
+import { useEffect } from 'react'
+import { useDispatch, useSelector } from 'react-redux'
+import { fetchPostsRequest } from '../features/posts/postsSagaSlice'
+import '../App.css'
 
 function PostsList() {
-    const dispatch = useDispatch();
+  const dispatch = useDispatch()
+  const { posts, loading, error } = useSelector((state) => state.posts)
 
-    const { posts, loading, error } = useSelector((state) => state.posts)
+  useEffect(() => {
+    dispatch(fetchPostsRequest())
+  }, [dispatch])
 
-    console.log("Posts >>>", posts)
-    useEffect(() => {
-        dispatch(fetchPostsRequest())
-    }, [dispatch])
+  if (loading) {
+    return <p role="status">Loading posts...</p>
+  }
 
-    if (loading) {
-        return <h2>Loading Posts ....</h2>
-    }
-
-    if (error) {
-        return (
-            <div>
-                <h2>Error: {error}</h2>
-                <button onClick={() => dispatch(fetchPostsRequest())}>Retry</button>
-            </div>
-        )
-    }
+  if (error) {
     return (
-        <div>
-            <h2>Posts List</h2>
-            <button onClick={() => { }}>Refresh posts</button>
-
-            {
-                posts.map((post) => <div>
-                    <p>{post.name}</p>
-                </div>)
-            }
-        </div>
+      <section>
+        <p className="error" role="alert">Error: {error}</p>
+        <button onClick={() => dispatch(fetchPostsRequest())}>Retry</button>
+      </section>
     )
+  }
+
+  return (
+    <section>
+      <div>
+        <h2>Posts List</h2>
+        <button onClick={() => dispatch(fetchPostsRequest())}>Refresh posts</button>
+      </div>
+      <div className="posts-list">
+        {posts.map((post) => (
+          <article className="post" key={post.id}>
+            <h3>{post.title}</h3>
+            <p>{post.body}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
 }
 
 export default PostsList

@@ -1,14 +1,11 @@
-import React from 'react'
-import UserList from "./components/UserList"
-import PostsList from "./components/PostsList"
+import PostsList from './components/PostsList'
 
-const App = () => {
+function App() {
   return (
-    <div>
-      <h2>Redux Thunk Demo</h2>
-      {/* <UserList /> */}
+    <main className="app">
+      <h1>Redux Saga Demo</h1>
       <PostsList />
-    </div >
+    </main>
   )
 }
 

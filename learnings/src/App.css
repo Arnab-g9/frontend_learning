@@ -1,0 +1,30 @@
+.app {
+  width: min(100% - 2rem, 52rem);
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.posts-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.post {
+  padding: 1rem 1.25rem;
+  border: 1px solid #dfe3eb;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.post h3 {
+  margin: 0 0 0.5rem;
+}
+
+.post p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.error {
+  color: #b42318;
+}
