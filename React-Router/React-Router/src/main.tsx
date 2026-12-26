@@ -13,6 +13,7 @@ import { Provider } from 'react-redux'
 import { store } from "./app/store.js"
 import Users from "./components/Users/Users"
 import SearchPage from "./Practice/autocomplete-search/Page/SearchPage"
+import Todo from './Practice/todo/pages/Todo.tsx'
 
 // mwthod-1
 // const router = createBrowserRouter([
@@ -47,6 +48,7 @@ const router = createBrowserRouter(
       <Route path='github' element={<Github />} loader={githubInfoLoader} />
       <Route path='users' element={<Users />} />
       <Route path='search' element={<SearchPage />} />
+      <Route path='todo' element={<Todo />} />
     </Route>
   )
 )
